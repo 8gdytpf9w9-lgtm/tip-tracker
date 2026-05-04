@@ -1,19 +1,25 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #6366f1;
-  --color-primary-dark: #4f46e5;
-  --color-accent: #10b981;
-  --color-accent-dark: #059669;
-  --color-surface: #1e1b4b;
-  --color-surface-light: #312e81;
-  --color-bg: #0f0d2e;
-  --color-card: #1e1b4b;
-  --color-card-hover: #2d2a6e;
-  --color-text: #e2e8f0;
-  --color-text-muted: #94a3b8;
-  --color-danger: #ef4444;
-  --color-warning: #f59e0b;
+  --color-primary: #1d4ed8;
+  --color-primary-dark: #1e40af;
+  --color-accent: #059669;
+  --color-accent-dark: #047857;
+  --color-surface: #ffffff;
+  --color-surface-dark: #f3f4f6;
+  --color-bg: #f9fafb;
+  --color-card: #ffffff;
+  --color-text: #111827;
+  --color-text-muted: #6b7280;
+  --color-danger: #dc2626;
+  --color-danger-light: #fef2f2;
+  --color-warning: #d97706;
+  --color-warning-light: #fffbeb;
+  --color-success: #059669;
+  --color-success-light: #ecfdf5;
+  --color-border: #e5e7eb;
+  --color-income: #059669;
+  --color-expense: #dc2626;
 }
 
 body {
@@ -22,36 +28,14 @@ body {
   color: var(--color-text);
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
 }
 
-@keyframes slide-up {
-  from {
-    transform: translateY(100%);
-    opacity: 0;
-  }
-  to {
-    transform: translateY(0);
-    opacity: 1;
-  }
+input, select, textarea {
+  font-family: inherit;
 }
 
-.animate-slide-up {
-  animation: slide-up 0.3s ease-out;
-}
-
+input[type="date"]::-webkit-calendar-picker-indicator,
 input[type="datetime-local"]::-webkit-calendar-picker-indicator {
-  filter: invert(0.7);
-}
-
-::-webkit-scrollbar {
-  width: 4px;
-}
-
-::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #312e81;
-  border-radius: 4px;
+  cursor: pointer;
 }
